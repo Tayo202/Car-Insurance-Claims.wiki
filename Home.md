@@ -7,3 +7,4 @@ Welcome to the Car-Insurance-Claims wiki!
 ![cars with over 1000 users by age band](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/3831ee84-eae2-45fa-a00c-02ef0b9d59bc)
 ![cars with over 1000 users](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/ddd17901-d53d-4b5c-a6cf-15354fe4d792)
 ![car year mode with claim times](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/76bc0f88-b928-42d8-93d0-4faf86d125a1)
+![image](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/ca94f7f6-40a3-480f-9644-6dd558a14f53)
