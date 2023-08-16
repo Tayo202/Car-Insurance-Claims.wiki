@@ -9,4 +9,4 @@ Welcome to the Car-Insurance-Claims wiki!
 ![car year mode with claim times](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/76bc0f88-b928-42d8-93d0-4faf86d125a1)
 ![image](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/ca94f7f6-40a3-480f-9644-6dd558a14f53)
 ![Raw Data2](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/c601f202-ed12-4749-be57-daffd5a85fcd)
-![Uploading Cleaned Data.png…]()
+![Cleaned Data](https://github.com/Tayo202/Car-Insurance-Claims/assets/97166079/a5d3dab1-6b2e-4361-a532-6efbfcfacb40)
